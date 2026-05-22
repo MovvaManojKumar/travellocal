@@ -1,0 +1,189 @@
+.main {
+  background-color: var(--background-light);
+  min-height: 100vh;
+  padding: var(--spacing-2xl) 0;
+}
+
+.container {
+  display: flex;
+  gap: var(--spacing-2xl);
+  align-items: flex-start;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-xs);
+}
+
+.subtitle {
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: var(--spacing-xl);
+}
+
+.section {
+  background: white;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid #e5e7eb;
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.sectionHeader {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.sectionHeaderFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.sectionTitle {
+  font-size: 0.875rem;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.counter {
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 0.875rem;
+}
+
+.added {
+  color: #059669; /* Green */
+  margin-left: var(--spacing-sm);
+}
+
+.formRow {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.formGroup {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+}
+
+.input {
+  border: 1px solid #e5e7eb;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.travellerCard {
+  border: 1px solid #e5e7eb;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.travellerCardCollapsed {
+  border: 1px solid #e5e7eb;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.travellerHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.name {
+  font-weight: 600;
+  color: var(--text-dark);
+  flex: 1;
+}
+
+.chevron {
+  color: var(--text-muted);
+}
+
+.travellerDetails {
+  margin-left: 34px;
+  font-size: 0.875rem;
+  color: var(--text-dark);
+}
+
+.travellerDetails p {
+  margin-bottom: var(--spacing-xs);
+}
+
+.passportBox {
+  background-color: #f8fafc;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.passportHeader {
+  display: flex;
+  justify-content: space-between;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+}
+
+.passportGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: var(--spacing-sm);
+  color: var(--text-muted);
+}
+
+.sidebar {
+  width: 350px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    flex-direction: column;
+  }
+}

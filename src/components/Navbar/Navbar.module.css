@@ -1,0 +1,101 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: var(--spacing-sm) 0;
+  color: white;
+  background-color: rgba(10, 25, 47, 0.95); /* Solid dark background to prevent overlap issues */
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoContainer {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: 0;
+  display: block;
+  margin-top: -8px;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.currencySelector {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: white;
+  cursor: pointer;
+}
+
+.chevron {
+  font-size: 0.75rem;
+}
+
+.langSelect {
+  background: transparent;
+  color: white;
+  border: none;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  font-size: 0.875rem;
+}
+
+.langSelect option {
+  color: var(--text-dark);
+}
+
+.loginBtn {
+  border: 1px solid white;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-sm);
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.loginBtn:hover {
+  background-color: white;
+  color: var(--primary-color);
+}
+
+.menuBtn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.5rem;
+  border-radius: var(--border-radius-sm);
+}
+
+.menuBtn span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: white;
+}
